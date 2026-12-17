@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07110d">
+  <meta name="description" content="Christmas — ประวัติ ความหมาย ธรรมเนียม และเรื่องราวของวันสมโภชพระคริสตสมภพ">
+  <title>CHRISTMAS — The Nativity & The Season</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <header class="header">
+    <a class="logo" href="#home"><span>✦</span> CHRISTMAS <small>THE NATIVITY & THE SEASON</small></a>
+    <button class="menu" id="menu" aria-label="เปิดเมนู" aria-expanded="false"><i></i><i></i></button>
+    <nav id="nav">
+      <a href="#home">หน้าหลัก</a><a href="#meaning">ความหมาย</a><a href="#history">ประวัติ</a>
+      <a href="#dates">วันเฉลิมฉลอง</a><a href="#traditions">ธรรมเนียม</a><a href="#sources">แหล่งที่มา</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div><div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">A SEASON OF LIGHT · PEACE · HOPE</p>
+        <h1>CHRIST<br><em>MAS</em></h1>
+        <div class="gold-rule"></div>
+        <p class="hero-thai">วันสมโภชพระคริสตสมภพ</p>
+        <p class="hero-desc">เรื่องราวแห่งความเชื่อ ประวัติศาสตร์ และวัฒนธรรม<br>ที่ส่งต่อความหมายของการให้และความหวังทั่วโลก</p>
+        <a class="button" href="#meaning">สำรวจเรื่องราว <span>↓</span></a>
+      </div>
+      <div class="hero-meta"><span>25 DECEMBER</span><span>FEAST OF THE NATIVITY</span><span>AN ANNUAL CELEBRATION</span></div>
+      <div class="hero-star">✧</div>
+    </section>
+
+    <section class="section meaning" id="meaning">
+      <div class="section-label">01 / OVERVIEW</div>
+      <div class="two-col">
+        <div><p class="eyebrow">WHAT IS CHRISTMAS?</p><h2>ความหมายของ<br><em>คริสต์มาส</em></h2><div class="gold-rule"></div></div>
+        <div class="prose">
+          <p class="lead">คริสต์มาส (อังกฤษ: Christmas; อังกฤษเก่า: Crīstesmæsse หมายถึง “พิธีมิสซาของพระคริสต์”) หรือวันสมโภชพระคริสตสมภพ (Feast of the Nativity) เป็นเทศกาลประจำปีเพื่อเฉลิมฉลองการประสูติของพระเยซู</p>
+          <p>วันดังกล่าวเป็นทั้งวันสำคัญทางศาสนาและวัฒนธรรม สำหรับคริสต์ศาสนิกชน คริสต์มาสเป็นช่วงเวลาสำคัญในปีพิธีกรรม โดยวันที่ 25 ธันวาคมเป็นวันเริ่มต้นเทศกาลพระคริสตสมภพ (Christmastide) ซึ่งตามธรรมเนียมตะวันตกดำเนินต่อเนื่องสิบสองวัน</p>
+          <p>ปัจจุบัน คริสต์มาสได้รับการเฉลิมฉลองในหลายประเทศ ทั้งโดยคริสต์ศาสนิกชนและผู้คนที่ร่วมกิจกรรมทางวัฒนธรรม เช่น การตกแต่ง การมอบของขวัญ การร้องเพลง และการพบปะครอบครัว</p>
+        </div>
+      </div>
+      <div class="facts-table">
+        <div><span>ชื่ออื่น</span><strong>วันสมโภชพระคริสตสมภพ · โนเอล · การประสูติของพระเยซู · Xmas · ตรุษฝรั่ง</strong></div>
+        <div><span>จัดขึ้นโดย</span><strong>คริสต์ศาสนิกชน และผู้คนจากหลากหลายศาสนาและวัฒนธรรม</strong></div>
+        <div><span>ประเภท</span><strong>ศาสนา · วัฒนธรรม</strong></div>
+        <div><span>ความสำคัญ</span><strong>การเฉลิมฉลองการประสูติของพระเยซู</strong></div>
+        <div><span>การถือปฏิบัติ</span><strong>ศาสนพิธี การให้ของขวัญ การรวมตัว และการตกแต่งเชิงสัญลักษณ์</strong></div>
+        <div><span>ความถี่</span><strong>ทุกปี</strong></div>
+      </div>
+    </section>
+
+    <section class="history section" id="history">
+      <div class="section-label">02 / HISTORY</div>
+      <div class="history-head"><p class="eyebrow">FROM EARLY CHRISTIANITY TO TODAY</p><h2>ประวัติและพัฒนาการ<br><em>ของวันคริสต์มาส</em></h2><p class="muted">วันที่แน่นอนของการประสูติไม่ปรากฏในหลักฐานพระคัมภีร์ ประวัติการกำหนดวันฉลองจึงเป็นเรื่องที่นักประวัติศาสตร์ศึกษาและอภิปรายกัน</p></div>
+      <div class="timeline">
+        <article><span class="year">ยุคแรกเริ่ม</span><div><h3>การระลึกถึงการประสูติ</h3><p>ชุมชนคริสต์ยุคแรกให้ความสำคัญกับการระลึกถึงพระชนมชีพ การสิ้นพระชนม์ และการกลับคืนพระชนมชีพของพระเยซู ส่วนวันประสูติไม่ได้มีวันที่ระบุแน่ชัดในพระคัมภีร์</p></div></article>
+        <article><span class="year">คริสต์ศตวรรษที่ 4</span><div><h3>วันที่ 25 ธันวาคม</h3><p>หลักฐานทางประวัติศาสตร์แสดงว่าคริสตจักรในกรุงโรมมีการฉลองการประสูติของพระเยซูในวันที่ 25 ธันวาคมในคริสต์ศตวรรษที่ 4 ก่อนที่ธรรมเนียมนี้จะแพร่หลายไปในคริสต์ศาสนาตะวันตก</p></div></article>
+        <article><span class="year">หลายศตวรรษต่อมา</span><div><h3>ธรรมเนียมหลากหลาย</h3><p>พิธีกรรมและประเพณีคริสต์มาสพัฒนาขึ้นแตกต่างกันในแต่ละภูมิภาค ทั้งพิธีในโบสถ์ เพลง การประดับตกแต่ง และการรวมตัวของชุมชน</p></div></article>
+        <article><span class="year">ยุคสมัยใหม่</span><div><h3>เทศกาลระดับนานาชาติ</h3><p>คริสต์มาสกลายเป็นทั้งวันสำคัญทางศาสนาและเทศกาลวัฒนธรรมในหลายสังคม มีธรรมเนียมการให้ของขวัญ การ์ด เพลง และกิจกรรมทางเศรษฐกิจในช่วงปลายปี</p></div></article>
+      </div>
+      <aside class="history-note"><span>NOTE</span><p>นักวิชาการเสนอคำอธิบายหลายแนวทางเกี่ยวกับการเลือกวันที่ 25 ธันวาคม เช่น การคำนวณตามแนวคิดทางศาสนาในยุคแรก หรือความสัมพันธ์กับเทศกาลฤดูหนาวของโรมัน แต่ยังไม่ควรสรุปว่าเหตุผลใดเป็นข้อยุติเพียงหนึ่งเดียว</p></aside>
+    </section>
+
+    <section class="dates section" id="dates">
+      <div class="section-label">03 / DATES AROUND THE WORLD</div>
+      <div class="two-col date-heading"><div><p class="eyebrow">ONE CELEBRATION, DIFFERENT CALENDARS</p><h2>วันเฉลิมฉลอง<br><em>ทั่วโลก</em></h2></div><p class="prose muted">คริสต์ศาสนจักรส่วนใหญ่ฉลองคริสต์มาสในวันที่ 25 ธันวาคม แต่บางคริสตจักรใช้ปฏิทินจูเลียนหรือธรรมเนียมปฏิทินที่ต่างกัน ทำให้วันฉลองตรงกับวันที่ต่างออกไปเมื่อเทียบกับปฏิทินเกรกอเรียน</p></div>
+      <div class="date-grid">
+        <article><strong>25</strong><span>ธันวาคม</span><small>คริสต์ศาสนาตะวันตก และคริสตจักรตะวันออกบางส่วน</small></article>
+        <article><strong>06</strong><span>มกราคม</span><small>คริสตจักรอาร์มีเนียอะโพสโตลิกในหลายพื้นที่</small></article>
+        <article><strong>07</strong><span>มกราคม</span><small>คริสตจักรออร์ทอดอกซ์บางส่วนที่ใช้ปฏิทินจูเลียนสำหรับวันฉลอง</small></article>
+        <article><strong>19</strong><span>มกราคม</span><small>ธรรมเนียมของอาร์มีเนียในเขตอัครบิดรแห่งเยรูซาเลม</small></article>
+      </div>
+      <p class="small-note">หมายเหตุ: วันที่ที่แสดงเป็นวันที่ตามปฏิทินเกรกอเรียนในปัจจุบัน ธรรมเนียมอาจแตกต่างกันตามคริสตจักรและภูมิภาค</p>
+    </section>
+
+    <section class="traditions section" id="traditions">
+      <div class="section-label">04 / SYMBOLS & TRADITIONS</div>
+      <div class="center"><p class="eyebrow">THE LANGUAGE OF THE SEASON</p><h2>สัญลักษณ์และ<br><em>ธรรมเนียมคริสต์มาส</em></h2><p class="muted">ประเพณีที่ผสมผสานความเชื่อ ประวัติศาสตร์ และวัฒนธรรมท้องถิ่น</p></div>
+      <div class="tradition-grid">
+        <article><div class="tradition-image tree"></div><h3>ต้นคริสต์มาส</h3><p>ต้นไม้เขียวชอุ่มที่นำมาตกแต่งด้วยแสงไฟและเครื่องประดับ กลายเป็นสัญลักษณ์ที่พบได้ทั่วไปในเทศกาล</p></article>
+        <article><div class="tradition-image nativity"></div><h3>ฉากการประสูติ</h3><p>ภาพหรือฉากจำลองเหตุการณ์การประสูติของพระเยซู ใช้ประกอบการระลึกถึงเรื่องราวตามความเชื่อคริสต์</p></article>
+        <article><div class="tradition-image gifts"></div><h3>การให้ของขวัญ</h3><p>ธรรมเนียมการมอบของขวัญและการ์ดเพื่อแสดงความรัก ความปรารถนาดี และการแบ่งปัน</p></article>
+        <article><div class="tradition-image lights"></div><h3>แสงไฟและพวงมาลัย</h3><p>การตกแต่งบ้าน โบสถ์ และพื้นที่สาธารณะด้วยไฟ มาลัย พวงหรีด และพืชประดับตามธรรมเนียมของแต่ละพื้นที่</p></article>
+      </div>
+      <div class="santa-note"><span class="santa-mark">✦</span><div><h3>ซานตาคลอสและผู้ให้ของขวัญ</h3><p>ซานตาคลอสมีความเชื่อมโยงทางประวัติศาสตร์กับนักบุญนิโคลัส และพัฒนารูปแบบผ่านเรื่องเล่าและวัฒนธรรมหลายยุคหลายพื้นที่ บุคคลที่เกี่ยวข้อง เช่น Father Christmas, Saint Nicholas และ Christkind มีที่มาและธรรมเนียมแตกต่างกัน</p></div></div>
+    </section>
+
+    <section class="closing"><p class="eyebrow">A MESSAGE OF HOPE</p><blockquote>“May the light of the season<br>bring peace to every heart.”</blockquote><span>✦</span></section>
+
+    <section class="sources section" id="sources">
+      <div class="section-label">05 / REFERENCES</div>
+      <div class="two-col"><div><p class="eyebrow">FURTHER READING</p><h2>แหล่งที่มา<br><em>และค้นคว้าเพิ่มเติม</em></h2></div><p class="prose muted">เนื้อหาสรุปเรียบเรียงจากข้อมูลที่ให้มาและแหล่งอ้างอิงด้านประวัติศาสตร์และศาสนาที่เปิดอ่านเพิ่มเติมได้</p></div>
+      <ol class="source-list">
+        <li><div><strong>Encyclopaedia Britannica — Christmas</strong><p>ภาพรวมความหมาย ประวัติ และธรรมเนียมของเทศกาลคริสต์มาส</p><a href="https://www.britannica.com/topic/Christmas" target="_blank" rel="noopener">britannica.com/topic/Christmas ↗</a></div></li>
+        <li><div><strong>History.com — History of Christmas</strong><p>บทความเกี่ยวกับพัฒนาการทางประวัติศาสตร์และประเพณีคริสต์มาส</p><a href="https://www.history.com/topics/christmas/history-of-christmas" target="_blank" rel="noopener">history.com/topics/christmas ↗</a></div></li>
+        <li><div><strong>Encyclopaedia Britannica — Saint Nicholas</strong><p>ข้อมูลเกี่ยวกับนักบุญนิโคลัสและความเชื่อมโยงกับประเพณีผู้ให้ของขวัญ</p><a href="https://www.britannica.com/biography/Saint-Nicholas" target="_blank" rel="noopener">britannica.com/biography/Saint-Nicholas ↗</a></div></li>
+        <li><div><strong>Bible — Luke 2:1–20</strong><p>เรื่องราวการประสูติของพระเยซูในพระวรสารนักบุญลูกา</p><a href="https://www.biblegateway.com/passage/?search=Luke%202%3A1-20&version=NIV" target="_blank" rel="noopener">biblegateway.com — Luke 2 ↗</a></div></li>
+      </ol>
+      <p class="disclaimer">หมายเหตุ: วันที่ประสูติจริงของพระเยซูไม่เป็นที่ทราบแน่ชัด และข้อเสนอเกี่ยวกับที่มาของวันที่ 25 ธันวาคมยังมีการอภิปรายในวงวิชาการ เนื้อหานี้จัดทำเพื่อการศึกษาเบื้องต้น</p>
+    </section>
+  </main>
+  <footer><a class="logo" href="#home">✦ CHRISTMAS</a><p>HISTORY · FAITH · CULTURE · SHARED JOY</p><a href="#home">กลับสู่ด้านบน ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
